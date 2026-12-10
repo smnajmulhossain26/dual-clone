@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DualClone</string>
+    <string name="tab_apps">Apps</string>
+    <string name="tab_clones">My Clones</string>
+
+    <string name="search_hint">Search apps…</string>
+    <string name="no_apps_found">No apps found.</string>
+    <string name="no_clones_yet">No clones yet. Pick an app and tap Clone to make your first one.</string>
+    <string name="clone">Clone</string>
+    <string name="no_clones">No clones yet</string>
+    <string name="version_format">v%1$s</string>
+
+    <plurals name="clone_count">
+        <item quantity="one">%d clone</item>
+        <item quantity="other">%d clones</item>
+    </plurals>
+
+    <string name="app_icon_description">App icon</string>
+    <string name="detail_version">Version %1$s  •  APK size %2$s</string>
+    <string name="split_apk_warning">This app uses split APKs (App Bundle). DualClone cannot clone split APKs in this version.</string>
+    <string name="install_permission_hint">DualClone needs permission to install apps from unknown sources before it can install a clone. Allow it once in Settings.</string>
+    <string name="install_permission_button">Open install settings</string>
+    <string name="install_permission_needed">Please allow DualClone to install unknown apps first.</string>
+    <string name="create_clone">Create Clone</string>
+    <string name="existing_clones">Clones of this app</string>
+    <string name="no_clones_for_app">No clones of this app yet.</string>
+
+    <string name="cloning_title">Cloning %1$s</string>
+    <string name="cloning_starting">Starting…</string>
+    <string name="clone_done">%1$s is ready — find it on your home screen.</string>
+    <string name="clone_failed">Cloning failed</string>
+
+    <string name="launch">Launch</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="remove_record">Remove</string>
+    <string name="clone_not_installed">This clone is no longer installed on the phone.</string>
+    <string name="clone_no_launcher">This clone has no launcher activity.</string>
+    <string name="clone_storage">Data: %1$s  •  Cache: %2$s</string>
+    <string name="clone_storage_unavailable">Storage: unavailable</string>
+    <string name="clone_storage_loading">Storage: loading…</string>
+
+    <string name="usage_access_hint">To show how much storage each clone uses, allow DualClone to access usage data. This is optional — cloning works without it.</string>
+    <string name="usage_access_button">Allow usage access</string>
+</resources>

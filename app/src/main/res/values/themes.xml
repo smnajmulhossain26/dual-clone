@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DualClone" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dualclone_primary</item>
+        <item name="colorPrimaryVariant">@color/dualclone_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/dualclone_secondary</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+    </style>
+</resources>
